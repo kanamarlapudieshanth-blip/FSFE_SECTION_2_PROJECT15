@@ -1,1 +1,3 @@
-# FSFE_SECTION_2_PROJECT15
+## Bank Grievance & Complaint Management System
+
+A web-based platform designed to simplify and streamline the banking complaint management process. Customers can register complaints, select relevant categories, provide detailed descriptions, and track the status of their submissions in real time. The system provides staff with an administrative interface to review complaints, manage cases, update resolution progress, and maintain transparency throughout the process. The project aims to improve customer service, enhance accountability, and ensure efficient grievance resolution through a centralized digital platform.
